@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/baniya-santosh">LinkedIn</a> ·
-  <a href="mailto:santoshbaniya088@gmail.com">Email</a> ·
+  <a href="mailto:santosh.baniya088@gmail.com">Email</a> ·
   <a href="https://github.com/santoshbaniya">GitHub</a>
 </p>
 
